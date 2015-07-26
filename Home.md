@@ -15,5 +15,5 @@ The main features are
 ## Python
 
 ### Particle tracking
-  * [Crocker and Grier](CrockerandGrier)
-  * [Multiscale](http://lamson-research.blogspot.fr/2015/02/multiscale-localisation-in-2d-howto.html) 
+  * [Crocker and Grier](https://github.com/MathieuLeocmach/colloids/blob/master/python/colloids/notebooks/CrockerGrier.ipynb)
+  * [Multiscale](https://github.com/MathieuLeocmach/colloids/blob/master/python/colloids/notebooks/Multiscale.ipynb) 
