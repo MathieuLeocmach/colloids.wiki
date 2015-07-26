@@ -59,6 +59,9 @@ Add C:\MinGW\bin to the PATH environment variable. Environment variables can be 
 
 ### Get the source from GitHub
 
+    :::sh
+    git clone https://github.com/MathieuLeocmach/colloids.git ~/src/colloids
+
 ### Configure
 
 In the MinGW console (also called MSys) : 
