@@ -23,10 +23,10 @@ For the C++ implementation, you will also need CImg.h in your include path.
 Setup and install
 ------------------
 
-You can obtain the last version of the code via subversion
+You can obtain the last version of the code from GitHub
 
     :::sh
-    svn co https://colloids.svn.sourceforge.net/svnroot/colloids/trunc ~/src/colloids
+    git clone https://github.com/MathieuLeocmach/colloids.git ~/src/colloids
 
 Optimized C++ code can be compiled via.
 
