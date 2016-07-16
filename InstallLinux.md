@@ -46,8 +46,9 @@ The C++ version of the multiscale tracker can be compiled via
 ```sh
 cd ~/src/colloids/multiscale/Release
 make all
-make install
 ```
+
+The resulting `multiscale` file is a program you can copy in your PATH (eg. ~/local/bin). Alternatively, you can add `~/src/colloids/multiscale/Release` to your PATH environment variable.
 
 It is much more recent code, highly optimized and required for most practical 3D tracking purposes (except if you have hundred of Gb of RAM and time to spare).
 
