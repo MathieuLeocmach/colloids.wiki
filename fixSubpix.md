@@ -1,4 +1,4 @@
-# How to fix subpixel resolution (Bug discovered in Jan 2017)
+# How to fix subpixel resolution (Bug discovered in Jan 2017, fixed the 23 of Jan 2017)
 
 This applies only to legacy C++ tracker (not multiscale).
 
@@ -17,7 +17,7 @@ Note that if you have 3D data and that the voxel size was (even slightly) differ
     subpix =  subpix * abs(subpix) / (0.23 * 0.23) * 0.5
     z = (pixel + subpix) * ZXratio
 
-However, if you still have access to image data, I strongly suggest you wait until I fix the bug, hopefully later this week.
+However, if you still have access to image data, I strongly suggest you re-run the (updated) tracker on it.
 
 For the story, this bug (and the way to fix existing output) was discovered thanks to this paper:
 
